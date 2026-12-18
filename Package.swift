@@ -6,8 +6,8 @@ import Foundation
 // tags are load-bearing: KMMBridge looks for them verbatim and fails the publish if
 // they've drifted.
 // BEGIN KMMBRIDGE VARIABLES BLOCK (do not edit)
-let remoteKotlinUrl = "https://github.com/code-payments/flipcash-shared-core-spm/releases/download/0.21.0/SharedCore.xcframework.zip"
-let remoteKotlinChecksum = "e5937e1c0a93479a9df7be543d964e159209b7e41f3de2d59deaafb90e70371e"
+let remoteKotlinUrl = "https://github.com/code-payments/flipcash-shared-core-spm/releases/download/0.22.0/SharedCore.xcframework.zip"
+let remoteKotlinChecksum = "e189519eebf68a7c997c5178127be8a90c4f9a828d3277531a0253cef6495518"
 let packageName = "SharedCore"
 // END KMMBRIDGE BLOCK
 

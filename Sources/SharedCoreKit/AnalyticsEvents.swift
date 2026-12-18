@@ -28,9 +28,13 @@ public typealias GroupType = SharedCore.GroupType
 public typealias GroupField = SharedCore.GroupField
 public typealias GroupInviteSheetSource = SharedCore.GroupInviteSheetSource
 public typealias GroupInviteMethod = SharedCore.GroupInviteMethod
+public typealias AccessKeyBackupHow = SharedCore.AccessKeyBackupHow
+public typealias PushPromptTrigger = SharedCore.PushPromptTrigger
 public typealias GroupInviteSource = SharedCore.GroupInviteSource
 public typealias GroupAccess = SharedCore.GroupAccess
 public typealias GroupGateFunding = SharedCore.GroupGateFunding
+public typealias ChatKind = SharedCore.ChatKind
+public typealias JoinMethod = SharedCore.JoinMethod
 public typealias SearchResultType = SharedCore.SearchResultType
 public typealias CurrencyInfoTile = SharedCore.CurrencyInfoTile
 public typealias CurrencyInfoMoreOption = SharedCore.CurrencyInfoMoreOption
@@ -57,10 +61,14 @@ public typealias ErrorModalEvents = SharedCore.ErrorModalEvents
 public typealias AccountEvents = SharedCore.AccountEvents
 public typealias ButtonEvents = SharedCore.ButtonEvents
 public typealias GroupEvents = SharedCore.GroupEvents
+public typealias AccessKeyEvents = SharedCore.AccessKeyEvents
+public typealias PushEvents = SharedCore.PushEvents
 public typealias CommunityChatEvents = SharedCore.CommunityChatEvents
 public typealias ProfileEvents = SharedCore.ProfileEvents
 public typealias SearchEvents = SharedCore.SearchEvents
 public typealias PaymentRequestEvents = SharedCore.PaymentRequestEvents
+public typealias GroupSendEvents = SharedCore.GroupSendEvents
+public typealias DMSendEvents = SharedCore.DMSendEvents
 
 /// A property value as the iOS sender needs it. Mixpanel is not a dependency of this
 /// package, so the app maps these to `MixpanelType` itself.
